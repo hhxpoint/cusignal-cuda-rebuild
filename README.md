@@ -62,6 +62,15 @@ python -m pytest python -q
 
 ---
 
+<!-- project-chart:start -->
+
+## Project Composition
+
+<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/cusignal-cuda-rebuild" width="100%"></a>
+
+<sub>164 files by type · snapshot 2026-12-02</sub>
+<!-- project-chart:end -->
+
 ## 上游与许可
 
 - Upstream: [rapidsai/cusignal](https://github.com/rapidsai/cusignal)
